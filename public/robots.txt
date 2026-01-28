@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /node_modules
+Disallow: /.env
+Disallow: /dist
+
+# Crawler speed
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://sportybetglitch.com/sitemap.xml

@@ -1,0 +1,104 @@
+:root {
+  --color-primary: #000000; /* black */
+  --color-accent: #EC1C24; /* primary red */
+  --color-hover-accent: #C4161D; /* slightly darker on hover */
+  --color-white: #FFFFFF;
+  --color-secondary: #008000; /* green for odds */
+  --color-dark-gray: #1C1C1C; /* UI sections */
+  --color-very-dark: #111111;
+  --color-light-gray: #CCCCCC;
+  --color-gray-text: #888888;
+  --font-base: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+
+  font-family: var(--font-base);
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--color-white);
+  background-color: var(--color-primary);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* Performance optimizations */
+  contain: layout style;
+  will-change: auto;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--color-primary);
+  /* Prevent layout shifts */
+  overflow-y: scroll;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Optimize images */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Reduce CLS */
+input, textarea, select {
+  font-family: inherit;
+  font-size: 16px;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
